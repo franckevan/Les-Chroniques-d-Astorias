@@ -216,3 +216,5 @@ Assa JEAN
 Yapi Franck
 
 Depohi Elie
+
+Soro a dragué Monica 
